@@ -31,7 +31,7 @@ export default function PieChart({ data }: PieChartProps) {
             fill="#8884d8"
             dataKey="value"
           >
-            {data.data.map((entry, index) => (
+            {data.data.map((_, index) => (
               <Cell key={`cell-${index}`} fill={COLORS[index % COLORS.length]} />
             ))}
           </Pie>

@@ -3,10 +3,10 @@
   "private": true,
   "version": "1.0.0",
   "description": "Modern analytics dashboard built with React, TypeScript, and Tailwind CSS",
-  "author": "Your Name",
+  "author": "Amin Dekh",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/analytics-dashboard.git"
+    "url": "https://github.com/amindekh/analytics-dashboard.git"
   },
   "keywords": [
     "react",
@@ -19,7 +19,10 @@
     "portfolio"
   ],
   "type": "module",
+  "homepage": "https://amindekh.github.io/analytics-dashboard",
   "scripts": {
+    "predeploy": "npm run build",
+    "deploy": "gh-pages -d build",
     "dev": "vite",
     "build": "tsc -b && vite build",
     "lint": "eslint .",

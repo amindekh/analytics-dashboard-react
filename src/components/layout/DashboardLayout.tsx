@@ -2,7 +2,7 @@
  * Main dashboard layout wrapper
  */
 
-import { ReactNode } from 'react';
+import type { ReactNode } from 'react';
 import Header from './Header';
 
 interface DashboardLayoutProps {
